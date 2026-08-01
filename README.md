@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 
 <img align="right" width="60" src="logo.png"/>
 
-[![wakatime](https://wakatime.com/badge/user/d64e78f9-9e26-46de-b726-cb92e8a04df5.svg?style=for-the-badge&color=1A2130)](https://wakatime.com/@d64e78f9-9e26-46de-b726-cb92e8a04df5)
-[![ProfileViews](https://komarev.com/ghpvc/?username=asakiyuki&color=1A2130&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true)](#)
+[![wakatime](https://wakatime.com/badge/user/d64e78f9-9e26-46de-b726-cb92e8a04df5.svg?style=for-the-badge&color=89b4fa)](https://wakatime.com/@d64e78f9-9e26-46de-b726-cb92e8a04df5)
+[![ProfileViews](https://komarev.com/ghpvc/?username=asakiyuki&color=89b4fa&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true)](#)
 
 
 <h1 align="left">Introduction</h1>

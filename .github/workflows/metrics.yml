@@ -16,11 +16,11 @@ jobs:
           filename: metrics/overview.svg
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Ho_Chi_Minh
-          config_css: |
+          extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{color:#57606a}
-            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}footer{color:#b1bac4}}
+            footer{display:none}
+            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}
       - name: Languages
         uses: lowlighter/metrics@latest
         with:
@@ -30,12 +30,13 @@ jobs:
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage
+          plugin_languages_limit: 14
           config_timezone: Asia/Ho_Chi_Minh
-          config_css: |
+          extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{color:#57606a}
-            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}footer{color:#b1bac4}}
+            footer{display:none}
+            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}
       - name: Isometric calendar
         uses: lowlighter/metrics@latest
         with:
@@ -45,8 +46,8 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           config_timezone: Asia/Ho_Chi_Minh
-          config_css: |
+          extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{color:#57606a}
-            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}footer{color:#b1bac4}}
+            footer{display:none}
+            @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}

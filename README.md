@@ -21,3 +21,13 @@ Here are some ideas to get you started:
 
 <h1 align="left">Introduction</h1>
 - Hi 👋, I am Asaki Yuki (Real name is Trọng), and I am a programmer living in Vietnam.
+
+<h1 align="left">Now playing</h1>
+
+<img src="https://asakiyuki.com/api/librefm/card" alt="Recently played on Libre.fm" width="440"/>
+
+<h1 align="left">Stats</h1>
+
+<img src="metrics/overview.svg" alt="GitHub overview"/>
+<img src="metrics/languages.svg" alt="Most used languages"/>
+<img src="metrics/calendar.svg" alt="Contribution calendar"/>

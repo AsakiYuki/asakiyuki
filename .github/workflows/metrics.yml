@@ -19,7 +19,7 @@ jobs:
           extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{display:none}
+            footer{visibility:hidden}
             @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}
       - name: Languages
         uses: lowlighter/metrics@latest
@@ -36,7 +36,7 @@ jobs:
           extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{display:none}
+            footer{visibility:hidden}
             @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}
       - name: Isometric calendar
         uses: lowlighter/metrics@latest
@@ -50,5 +50,5 @@ jobs:
           extras_css: |
             svg{color:#57606a}
             .field svg{fill:#6e7781}
-            footer{display:none}
+            footer{visibility:hidden}
             @media (prefers-color-scheme:dark){svg{color:#e6edf3}.field svg{fill:#b1bac4}}

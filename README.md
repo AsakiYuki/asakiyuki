@@ -42,5 +42,3 @@ I build tools and frameworks for **Minecraft: Bedrock** add-ons and resource pac
 <h1 align="left">Stats</h1>
 
 <img src="metrics/overview.svg" alt="GitHub overview" width="480"/>
-<img src="metrics/languages.svg" alt="Most used languages" width="480"/>
-<img src="metrics/calendar.svg" alt="Contribution calendar" width="480"/>

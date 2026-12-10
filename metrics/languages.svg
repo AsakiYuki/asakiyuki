@@ -24,14 +24,14 @@ footer{display:none}
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="396.14629643790806" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="396.14629643790806" y="0" width="17.12992032350467" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="413.2762167614127" y="0" width="14.144770304808022" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="427.42098706622073" y="0" width="12.532359002817241" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="439.953346069038" y="0" width="7.599008644891559" height="8" fill="#44a51c"/>
-                    <rect mask="url(#languages-bar)" x="447.5523547139295" y="0" width="5.229068462480535" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="452.7814231764101" y="0" width="3.9024247649822845" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="456.6838479413924" y="0" width="3.3161520586076265" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="391.5272609187552" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="391.5272609187552" y="0" width="16.930186762630836" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="408.45744768138604" y="0" width="13.979843364847577" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="422.4372910462336" y="0" width="12.386232655320615" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="434.8235237015542" y="0" width="7.510404785265156" height="8" fill="#44a51c"/>
+                    <rect mask="url(#languages-bar)" x="442.33392848681933" y="0" width="5.168097924127753" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="447.5020264109471" y="0" width="3.856922790680474" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="451.3589492016276" y="0" width="8.6410507983724" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -44,7 +44,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>7.37 MB</div>
-                                <div>86.12%</div>
+                                <div>85.11%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -56,7 +56,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>262 kB</div>
-                                <div>3.07%</div>
+                                <div>3.04%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -68,7 +68,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>141 kB</div>
-                                <div>1.65%</div>
+                                <div>1.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -80,7 +80,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>72.5 kB</div>
-                                <div>0.85%</div>
+                                <div>0.84%</div>
                             </small>
                         </div>
                     </section>
@@ -94,7 +94,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>318 kB</div>
-                                <div>3.72%</div>
+                                <div>3.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -106,7 +106,7 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>233 kB</div>
-                                <div>2.72%</div>
+                                <div>2.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -118,19 +118,19 @@ footer{display:none}
                             </div>
                             <small>
                                 <div>97.2 kB</div>
-                                <div>1.14%</div>
+                                <div>1.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Lua
+                                Other
                             </div>
                             <small>
-                                <div>61.6 kB</div>
-                                <div>0.72%</div>
+                                <div>162 kB</div>
+                                <div>1.88%</div>
                             </small>
                         </div>
                     </section>

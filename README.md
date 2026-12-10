@@ -24,10 +24,14 @@ Here are some ideas to get you started:
 
 <h1 align="left">Now playing</h1>
 
-<img src="https://www.asakiyuki.com/api/librefm/card" alt="Recently played on Libre.fm" width="440"/>
+<p align="center">
+  <img src="https://www.asakiyuki.com/api/librefm/card" alt="Recently played on Libre.fm" width="480"/>
+</p>
 
 <h1 align="left">Stats</h1>
 
-<img src="metrics/overview.svg" alt="GitHub overview"/>
-<img src="metrics/languages.svg" alt="Most used languages"/>
-<img src="metrics/calendar.svg" alt="Contribution calendar"/>
+<p align="center">
+  <img src="metrics/overview.svg" alt="GitHub overview" width="480"/>
+  <img src="metrics/languages.svg" alt="Most used languages" width="480"/>
+  <img src="metrics/calendar.svg" alt="Contribution calendar" width="480"/>
+</p>

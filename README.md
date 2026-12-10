@@ -37,7 +37,7 @@ I build tools and frameworks for **Minecraft: Bedrock** add-ons and resource pac
 
 <h1 align="left">Now playing</h1>
 
-<img src="https://www.asakiyuki.com/api/librefm/card" alt="Recently played on Libre.fm" width="440"/>
+<img src="https://www.asakiyuki.com/api/listenbrainz/card" alt="Recently played on ListenBrainz" width="440"/>
 
 <h1 align="left">Stats</h1>
 

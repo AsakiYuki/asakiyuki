@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 <h1 align="left">Introduction</h1>
 
-Hi 👋, I am **Asaki Yuki** (real name Trọng), a programmer living in Vietnam.
+Hi 👋, I am **Trọng** (you can call me Asaki Yuki), a programmer living in Vietnam.
 I build tools and frameworks for **Minecraft: Bedrock** add-ons and resource packs, plus small web tools on [asakiyuki.com](https://www.asakiyuki.com).
 
 <p>
